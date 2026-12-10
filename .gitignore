@@ -1,6 +1,7 @@
-# local-only: build helpers, preview config, print source and PDFs (except the published portfolio PDF)
+# local-only: build helpers, preview config, print sources and PDFs (except the published portfolio PDF).
+# The local full-name copy of the PDF (for applications) falls under *.pdf: never publish it.
 .claude/
 tools/
-print.html
+print*.html
 *.pdf
-!Haolong-Hou-Portfolio.pdf
+!Haolong-Portfolio.pdf
