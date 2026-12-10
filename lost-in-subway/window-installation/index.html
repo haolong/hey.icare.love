@@ -365,11 +365,16 @@ function toW(p) { return new THREE.Vector3((p[0] - L.cx) * L.s, (p[1] - L.cy) * 
 
 var ledPts = null, ledPts2 = null, wires = null, LED = null, dots = [];
 // Illustrative arrows along the LED strings: they show in a still image which way the dots run. Not part of the piece.
-var arrowG = null, ARW = new THREE.ConeGeometry(0.015, 0.066, 16), ARW_LIFT = 0.022, ARW_STEP = 0.6; // metres in the room: one arrow place about every 0.6 m of string
-var arwFill = new THREE.MeshBasicMaterial({ color: 0xffffff, transparent: true }), arwLine = new THREE.MeshBasicMaterial({ color: 0x14161b, side: THREE.BackSide, transparent: true });
-function arrowAt(p, d, both) { // a white cone with a dark rim; where dots run both ways two cones point away from each other
-  var q = new THREE.Quaternion().setFromUnitVectors(new THREE.Vector3(0, 1, 0), d), pos = p.clone().addScaledVector(d, both ? 0.043 : 0); pos.z += ARW_LIFT;
-  var a = new THREE.Mesh(ARW, arwFill), b = new THREE.Mesh(ARW, arwLine); a.position.copy(pos); b.position.copy(pos); a.quaternion.copy(q); b.quaternion.copy(q); b.scale.setScalar(1.4); b.renderOrder = 6; a.renderOrder = 7; arrowG.add(b); arrowG.add(a);
+// Small flat arrowheads that lie on the floor under the string like floor markings; the light dots run over them.
+// None on the string that runs outside the model. (Until 2026-12-10 they were large white cones above the strings.)
+var arrowG = null, ARW_LEN = 0.03, ARW_LIFT = -0.002, ARW_STEP = 0.6; // metres in the room: one arrow place about every 0.6 m of string; the string itself is 4 mm above the floor
+var ARW = new THREE.BufferGeometry(); ARW.setAttribute('position', new THREE.Float32BufferAttribute([0, 0.5, 0, -0.33, -0.5, 0, 0, -0.22, 0, 0.33, -0.5, 0].map(function (v) { return v * ARW_LEN; }), 3)); ARW.setIndex([0, 1, 2, 0, 2, 3]);
+var arwFill = new THREE.MeshBasicMaterial({ color: 0xffffff, transparent: true, side: THREE.DoubleSide, depthWrite: false, polygonOffset: true, polygonOffsetFactor: -4, polygonOffsetUnits: -4 }), arwLine = new THREE.MeshBasicMaterial({ color: 0x14161b, transparent: true, side: THREE.DoubleSide, depthWrite: false, polygonOffset: true, polygonOffsetFactor: -4, polygonOffsetUnits: -4 });
+function arrowAt(p, d, both) { // a flat white arrowhead with a dark rim in the plane of the floor (on stairs: of the slope); where dots run both ways two of them point away from each other
+  var w = new THREE.Vector3(d.y, -d.x, 0); if (w.lengthSq() < 1e-10) w.set(1, 0, 0); w.normalize(); // level and across the string
+  var q = new THREE.Quaternion().setFromRotationMatrix(new THREE.Matrix4().makeBasis(w, d, new THREE.Vector3().crossVectors(w, d)));
+  var pos = p.clone().addScaledVector(d, both ? 0.62 * ARW_LEN : 0); pos.z += ARW_LIFT;
+  var a = new THREE.Mesh(ARW, arwFill), b = new THREE.Mesh(ARW, arwLine); a.position.copy(pos); b.position.copy(pos); a.quaternion.copy(q); b.quaternion.copy(q); b.scale.setScalar(1.4); b.renderOrder = 3.3; a.renderOrder = 3.6; arrowG.add(b); arrowG.add(a); // drawn before the strings and the dots
 }
 var CONF = [[-17.5, 3.83, 5.7], [23.6, 2.64, 4.66], [1.5, 16, 10.19], [-21.2, 4.4, 9.67]]; // example confusing points (model metres)
 var JOUR = [
@@ -410,7 +415,7 @@ function buildLeds() {
       pos.push(p.x, p.y, p.z); alive.push(ok ? 1 : 0);
       if (ok) { nAlive++; if (name === 'out') nOut++; if (prev) wire.push(prev.x, prev.y, prev.z, p.x, p.y, p.z); prev = p; } else prev = null;
     }
-    var dd = DIRS[name] || {}, na = Math.max(1, Math.round(len / ARW_STEP));
+    var dd = DIRS[name] || {}, na = name === 'out' ? 0 : Math.max(1, Math.round(len / ARW_STEP)); // no arrows outside the model: they lie on floors
     for (var ai = 0; ai < na; ai++) {
       var da = len * (ai + 0.5) / na, sg = 0; while (sg < cum.length - 2 && cum[sg + 1] < da) sg++;
       var ua = (da - cum[sg]) / Math.max(1e-9, cum[sg + 1] - cum[sg]), pa = P[sg].clone().lerp(P[sg + 1], ua), xa = src[sg][0] + ua * (src[sg + 1][0] - src[sg][0]), dir = P[sg + 1].clone().sub(P[sg]);
