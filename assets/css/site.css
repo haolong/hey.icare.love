@@ -105,6 +105,7 @@ em { font-style: italic; }
 
 .hero-fig { margin: 0 0 clamp(64px, 9vw, 120px); }
 .hero-fig img { width: 100%; }
+video { display: block; width: 100%; height: auto; background: #000; }
 figure { margin: 0; }
 figcaption { font-size: 13px; line-height: 1.45; color: var(--muted); margin-top: 10px; max-width: 40rem; }
 figcaption .k { color: var(--ink); margin-right: 6px; }

@@ -81,3 +81,7 @@
 #the-inner-white .figs.three figcaption { font-size: 6.5pt; }
 /* The "play the game first" note is for the website only */
 .print-proj .spoiler-note { display: none; }
+/* Newspaper Night Sky: in print the film is its poster beside the caption, so the project stays on four pages */
+#newspaper-night-sky figure.film { display: grid; grid-template-columns: 62mm 1fr; gap: 0 5mm; align-items: end; }
+#newspaper-night-sky figure.film img { width: 62mm; height: auto; }
+#newspaper-night-sky figure.film figcaption { margin-top: 0; }

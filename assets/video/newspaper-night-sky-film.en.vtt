@@ -1,0 +1,163 @@
+WEBVTT
+
+00:00:01.300 --> 00:00:06.144
+Philadelphia. Saturday, the sixth of July, 1776.
+
+00:00:06.664 --> 00:00:11.101
+The Pennsylvania Evening Post prints a new text on its front page.
+
+00:00:11.621 --> 00:00:15.172
+It begins: “When, in the course of human events.”
+
+00:00:15.992 --> 00:00:20.367
+In this archive, it is the first printing of the Declaration of Independence.
+
+00:00:22.033 --> 00:00:23.456
+Watch what happens next.
+
+00:00:24.356 --> 00:00:28.784
+Each light is a printing: a newspaper, on the day it prints the same text.
+
+00:00:29.754 --> 00:00:32.421
+You can hear it too: a note for each printing.
+
+00:00:33.241 --> 00:00:35.696
+More Philadelphia papers within a week.
+
+00:00:36.216 --> 00:00:36.817
+New York.
+
+00:00:40.232 --> 00:00:40.801
+Hartford,
+
+00:00:41.330 --> 00:00:41.841
+Salem,
+
+00:00:43.527 --> 00:00:44.036
+Boston.
+
+00:00:44.626 --> 00:00:48.704
+Then Williamsburg in Virginia, and Portsmouth in New Hampshire.
+
+00:00:52.616 --> 00:00:54.921
+Fourteen newspapers in twenty-one days.
+
+00:00:56.941 --> 00:01:01.058
+The farther a town is from Philadelphia, the later its paper prints it.
+
+00:01:02.467 --> 00:01:10.698
+A story rarely stands alone. A thread follows one affair from story to story, in the order the papers printed them.
+
+00:01:11.518 --> 00:01:19.473
+This one runs through 1776: what the King said and what Congress said, up to the Declaration and after it.
+
+00:01:20.833 --> 00:01:22.086
+Where does this come from?
+
+00:01:22.906 --> 00:01:29.557
+One dataset: Chronicling America, Historic American Newspapers, 1770 to 1810.
+
+00:01:30.077 --> 00:01:39.918
+The pages are from the Library of Congress. Revolution Crossroads, a project of the Smithsonian and the Library, prepared them and added a new machine transcription.
+
+00:01:40.688 --> 00:01:44.958
+A hundred and ten newspapers. Seventy-seven thousand pages.
+
+00:01:46.367 --> 00:01:47.841
+Two things were done with them.
+
+00:01:48.561 --> 00:01:56.039
+An algorithm matched long runs of the same words between papers: forty-eight thousand stories, matched and not reviewed.
+
+00:01:56.859 --> 00:02:05.096
+Then the most widely printed were AI-reviewed against the page scans, printing by printing: eight hundred and fifty-seven stories.
+
+00:02:07.300 --> 00:02:09.027
+Why review? One word.
+
+00:02:09.797 --> 00:02:17.621
+The paper printed “staves”, the wood of a barrel. The machine read “slaves”. The scan settles it.
+
+00:02:19.741 --> 00:02:24.240
+The same reading turned up errors in the archive itself, listed for its keepers.
+
+00:02:25.433 --> 00:02:26.234
+Why do this?
+
+00:02:27.054 --> 00:02:28.839
+Something has been on my mind.
+
+00:02:29.359 --> 00:02:36.776
+The whole society has a limited sum of attention, and history is constantly repeating itself, in one way or another.
+
+00:02:37.296 --> 00:02:45.963
+Real change won’t happen unless we put long-term attention on a specific topic, until it becomes a trend toward a resolution.
+
+00:02:46.833 --> 00:02:49.275
+The old newspaper data cannot show that yet.
+
+00:02:49.795 --> 00:02:53.154
+But it does show what was printed, and what came back.
+
+00:02:54.074 --> 00:03:00.563
+So this project does one thing: it shows the data, honestly, generously, and at a glance,
+
+00:03:00.803 --> 00:03:03.766
+and lets the audience reach their own conclusions.
+
+00:03:05.300 --> 00:03:08.343
+To see what comes back, you need every story at once.
+
+00:03:08.863 --> 00:03:12.703
+So each story becomes a star, placed where it was first printed.
+
+00:03:13.223 --> 00:03:16.504
+As time passes, older stories drift into the distance.
+
+00:03:17.524 --> 00:03:21.068
+All forty-one years together: forty-eight thousand stars.
+
+00:03:22.088 --> 00:03:24.229
+The same stars can be sorted by topic.
+
+00:03:25.588 --> 00:03:27.016
+Or set around the year,
+
+00:03:28.038 --> 00:03:29.732
+each year behind the last.
+
+00:03:31.800 --> 00:03:34.763
+Search for fever, and its stories turn gold.
+
+00:03:35.783 --> 00:03:41.979
+Fever came back each late summer: sixty-three percent of its stories were first printed from July to September.
+
+00:03:43.533 --> 00:03:45.212
+Now ask your own question.
+
+00:03:45.932 --> 00:03:47.367
+Type a name: Hamilton.
+
+00:03:48.037 --> 00:03:56.847
+The stories that mention him turn gold, and the timeline shows when they came: in waves, in 1800 and in 1804.
+
+00:03:57.717 --> 00:04:04.108
+Open the brightest star of 1804: the death of General Hamilton, after his duel with Colonel Burr.
+
+00:04:04.928 --> 00:04:08.446
+Every printing can be read beside its page scan, or heard.
+
+00:04:09.166 --> 00:04:15.366
+[The site’s recorded reader] … The public mind being extremely agitated by the melancholy fate of that great man, Alexander Hamilton …
+
+00:04:16.267 --> 00:04:23.343
+The same archive can also be heard, as music: every row a newspaper, every note an issue or a printing.
+
+00:04:24.213 --> 00:04:32.875
+For a visitor who cannot see the page, an audio guide gives the same sky by ear: every star a note, and a voice to lead you.
+
+00:04:33.745 --> 00:04:41.194
+And for an AI tool, an MCP server hands back the site’s figures and data, or builds a night sky from your own collection.
+
+00:04:43.914 --> 00:04:51.323
+Newspaper Night Sky shows what the papers printed, where and when, and leaves the conclusions to you.
