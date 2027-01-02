@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Newspaper Night Sky — Haolong</title>
+<meta name="description" content="Newspaper Night Sky: how news moved through American newspapers, 1770–1810. Each star is a story that two or more papers printed.">
+<meta property="og:title" content="Newspaper Night Sky — Haolong">
+<meta property="og:image" content="https://hey.icare.love/assets/img/nns/home.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='12' fill='%23111'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="../">Haolong</a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="../" aria-current="page">Work</a>
+      <a href="../info/">Info</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+  <a class="back" href="../#work">← All work</a>
+
+  <header class="proj-head">
+    <p class="eyebrow"><b>02</b> · Oct – Dec 2026 · Major Studio 1 course</p>
+    <h1>Newspaper Night Sky</h1>
+    <p class="lede">How news moved through American newspapers, 1770–1810. In those decades, papers spread news by reprinting each other's stories. The site shows 48,406 stories that two or more papers in one surviving archive printed, as a night sky you can search, sort, follow and listen to.</p>
+    <dl class="facts">
+      <div><dt>Role</dt><dd>Solo project: research question, method, design and direction</dd></div>
+      <div><dt>Context</dt><dd>Major Studio 1 course, Project 2 (Fall 2026). MS Data Visualization, Parsons</dd></div>
+      <div><dt>Data</dt><dd>Smithsonian <em>Revolution Crossroads</em> collection, drawn from the Library of Congress's Chronicling America: 77,793 scanned pages from 110 newspaper series</dd></div>
+      <div><dt>Links</dt><dd><a href="https://newspapers.icare.love/">Live site</a> · <a href="https://github.com/Major-Studio-1/Project-02-newspaper-night-sky">Code and method on GitHub</a> · <a href="#film">Final film (5 min)</a></dd></div>
+    </dl>
+    <p class="ai-note">Tools: Python, SQLite, NMF topic modeling, text-reuse matching, three.js/WebGL, Canvas, Kokoro text-to-speech. AI help: the analysis, code and writing were developed with AI assistants (OpenAI Codex and Anthropic's Claude).</p>
+  </header>
+
+  <figure class="hero-fig">
+    <img src="../assets/img/nns/home.jpg" srcset="../assets/img/nns/home-sm.jpg 900w, ../assets/img/nns/home.jpg 1800w" sizes="(max-width: 1200px) 100vw, 1120px" width="1800" height="1013" alt="Home page of Newspaper Night Sky: the headline Watch news travel through early American newspapers, the counts of AI-reviewed and matched stories, and a dark sky of stars.">
+    <figcaption><span class="k">Home</span>The home page in December 2026. Each star is a story that two or more newspapers printed.</figcaption>
+  </figure>
+
+  <section class="chapter" id="film">
+    <div class="chapter-side"><span class="label">Film</span></div>
+    <div class="body">
+      <h2>The project in five minutes</h2>
+      <figure class="film">
+        <video controls preload="metadata" playsinline poster="../assets/img/nns/film-poster.jpg" width="1280" height="720">
+          <source src="../assets/video/newspaper-night-sky-film.mp4" type="video/mp4">
+          <track kind="captions" src="../assets/video/newspaper-night-sky-film.en.vtt" srclang="en" label="English">
+        </video>
+        <figcaption><span class="k">Film</span>4:59, December 2026, with English captions.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="chapter">
+    <div class="chapter-side"><span class="chapter-no">01</span><span class="label">Story telescope</span></div>
+    <div class="body">
+      <h2>Every story is a star</h2>
+      <p>In the Story telescope, each story is a star and time runs into the depth: <strong>the further away a star is, the earlier the story.</strong> Viewers can arrange the sky by place, topic or time of year, search it, and let time drift.</p>
+      <figure>
+        <img src="../assets/img/nns/telescope-place.jpg" srcset="../assets/img/nns/telescope-place-sm.jpg 900w, ../assets/img/nns/telescope-place.jpg 1800w" sizes="(max-width: 900px) 100vw, 840px" width="1800" height="1013" loading="lazy" alt="The Story telescope in Place view for 1796 to 1806: clusters of stars at the towns where stories were first printed in this archive, colored by region, above a timeline from 1770 to 1810.">
+        <figcaption><span class="k">Place</span>Stories at the town that printed them first in this archive, 1796–1806, colored by region.</figcaption>
+      </figure>
+      <div class="figs two">
+        <figure><img src="../assets/img/nns/telescope-topic-sm.jpg" width="900" height="506" loading="lazy" alt="Topic view of all years: stars in radial wedges, each labeled with its topic and topic family."><figcaption>Topic: one wedge for each topic, all years</figcaption></figure>
+        <figure><img src="../assets/img/nns/telescope-orbit-sm.jpg" width="900" height="506" loading="lazy" alt="Orbit view with a note on one finding: stories that mention fever crowd into late summer, and stories of fires are spread over the whole year."><figcaption>Orbit, with one of the site's six findings: fever stories return in late summer, fire stories show no season</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="chapter">
+    <div class="chapter-side"><span class="chapter-no">02</span><span class="label">One story</span></div>
+    <div class="body">
+      <h2>Follow one story from paper to paper</h2>
+      <p>Clicking a star opens its story beside the sky: a row for each newspaper with the days it printed the story, and the transcription beside a crop of the page scan. The Declaration of Independence, for example, appears in 14 of the archive's newspapers within 21 days, from July 6 to 26, 1776.</p>
+      <figure>
+        <img src="../assets/img/nns/story.jpg" srcset="../assets/img/nns/story-sm.jpg 900w, ../assets/img/nns/story.jpg 1800w" sizes="(max-width: 900px) 100vw, 840px" width="1800" height="1013" loading="lazy" alt="The Declaration of Independence open beside the sky: a chart with a row for each of fourteen newspapers and a dot on each day it printed the text, and the opening words beside a crop of the Pennsylvania Evening Post of July 6, 1776.">
+        <figcaption><span class="k">Story</span>The Declaration of Independence: 14 newspapers, 15 printings.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="chapter">
+    <div class="chapter-side"><span class="chapter-no">03</span><span class="label">Threads &amp; Listen</span></div>
+    <div class="body">
+      <h2>Read a thread, hear a year</h2>
+      <p>Threads follows eight affairs from story to story, in the order the papers printed them: Boston and the Congress in 1774, the King and Congress in 1776, the embargo of 1808–1809 and five more. Each thread is a sentence, a chart and a numbered list of printed pieces that open beside their scans.</p>
+      <p>Listen plays a year of the archive, or one story, as music: every note is a surviving issue or a printing. A story's printing can also be read aloud. The Audio guide gives the same night sky by ear, and is made for visitors who do not see the page. An exhibition mode plays the site by itself, for a large unattended screen, and a separate <a href="https://github.com/Major-Studio-1/Project-02-newspaper-night-sky-kit">kit</a> (an MCP server) lets AI tools fetch the site's figures and data.</p>
+      <div class="figs two">
+        <figure><img src="../assets/img/nns/thread-sm.jpg" width="900" height="506" loading="lazy" alt="The embargo thread, 1808 to 1809: a chart of eight AI-reviewed stories by the day each was first printed and the number of newspapers that printed it, above a list of the printed pieces."><figcaption>Threads: the embargo, 1808–1809, in 14 newspapers</figcaption></figure>
+        <figure><img src="../assets/img/nns/listen-sm.jpg" width="900" height="506" loading="lazy" alt="Listen page playing the Declaration of Independence in July 1776: a score with a row for each newspaper, bright notes on the days a paper printed the Declaration, and a line at July 17."><figcaption>Listen: the Declaration's printings as notes, July 1776</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <a class="next-proj" href="../owney/"><span class="label">Next project</span><strong>Owney — A Life in Tags →</strong></a>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="contact"><a href="../info/">Info</a><a href="https://www.instagram.com/one_sunny_morning/">Instagram</a><a href="https://github.com/haolong">GitHub</a><a href="../Haolong-Portfolio.pdf">Portfolio PDF</a></div>
+    <small>© 2026 Haolong</small>
+  </div>
+</footer>
+</body>
+</html>

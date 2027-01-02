@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lost in the Subway — Haolong</title>
+<meta name="description" content="Lost in the Subway: public research on finding the Brooklyn-bound J/Z platform at the Fulton Street subway station in Lower Manhattan, through fieldwork, a web game, a story kiosk, writing and a phone-made 3D model of the station's A/C–J/Z part.">
+<meta property="og:title" content="Lost in the Subway — Haolong">
+<meta property="og:image" content="https://hey.icare.love/assets/img/lis/station-fabric-crossing.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='12' fill='%23111'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="../">Haolong</a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="../" aria-current="page">Work</a>
+      <a href="../info/">Info</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+  <a class="back" href="../#work">← All work</a>
+
+  <header class="proj-head">
+    <p class="eyebrow"><b>01</b> · 2024 – present · Ongoing research</p>
+    <h1>Lost in the Subway</h1>
+    <p class="lede">The Fulton Street subway station in Lower Manhattan is easy to get lost in, most of all when changing from the A/C to the J/Z toward Brooklyn and Queens. Since 2024 I've studied that one wayfinding problem from many sides: fieldwork in the station, a web game that turns every wrong turn into data, a kiosk that collects stories of getting lost, a research paper, and a 3D model of the station's A/C–J/Z part, built with a phone.</p>
+    <dl class="facts">
+      <div><dt>Role</dt><dd>Solo project: research, fieldwork, photography, 3D scanning, design and code</dd></div>
+      <div><dt>Context</dt><dd>Intro to Data Visualization and Projection Mapping courses (Fall 2024), Design of Cities course (Spring 2026), and thesis project. MS Data Visualization, Parsons</dd></div>
+      <div><dt>Exhibited at</dt><dd>Parsons Care Festival, March 2026 · Parsons x Impact: Seaport Satellite, NYCxDesign, May 2026</dd></div>
+      <div><dt>Links</dt><dd><a href="https://findinsubway.icare.love/">Play the game</a> · <a href="https://findinsubway.icare.love/dashboard">Research dashboard</a> · <a href="https://lostinsubway.icare.love/">Story kiosk</a> · <a href="https://github.com/haolong/fulton-align">Fulton Align on GitHub</a> · <a href="https://www.instagram.com/lostinsubway/">@lostinsubway</a></dd></div>
+    </dl>
+    <p class="ai-note">Tools: p5.js, React, TypeScript, Firebase, Vercel, Polycam (iPhone LiDAR), COLMAP, Gaussian splatting (Brush), Blender, three.js. AI help: Claude Code and Claude Design (game), Google AI Studio and Gemini (kiosk), Codex and Claude Code (3D pipeline), Claude Code (installation demos, lab test, the 2026 film).</p>
+    <p class="ai-note">References: the coloring of the fabric renders and the fabric station draws on <a href="https://www.lehmannmaupin.com/artists/do-ho-suh">Do Ho Suh</a>'s translucent fabric architecture; the 4D trails draw on the time-stacked videos of <a href="https://www.instagram.com/reel/DdaH9kpg4iA/">Bradley Tangonan ("xy + t")</a>, <a href="https://www.instagram.com/p_h_r_o_/">p_h_r_o_ ("3D time block")</a> and <a href="https://www.instagram.com/vinils/">vinils</a>; the dark frame of the 2026 film draws on <a href="https://www.instagram.com/vladsgn/">Vlad Dita</a>'s video project "Fragments."</p>
+  </header>
+
+  <figure class="hero-fig">
+    <img src="../assets/img/lis/station-fabric-crossing.jpg" class="blend" srcset="../assets/img/lis/station-fabric-crossing-sm.jpg 900w, ../assets/img/lis/station-fabric-crossing.jpg 1800w" sizes="(max-width: 1200px) 100vw, 1120px" width="1800" height="1125" alt="Translucent model of the A/C–J/Z part of Fulton Street station: the green J/Z levels cross above the blue A/C platform, joined by red stairs.">
+    <figcaption><span class="k">Fig. 1</span>The A/C–J/Z part of Fulton Street station, rebuilt from my phone scans and rendered as colored fabric (November 2026).</figcaption>
+  </figure>
+
+  <!-- 01 origin -->
+  <section class="chapter" id="origin">
+    <div class="chapter-side">
+      <span class="chapter-no">01</span>
+      <span class="label">2024 · Intro to Data Visualization course</span>
+    </div>
+    <div class="body">
+      <h2>Where it started</h2>
+      <p>I thought of myself as an experienced New Yorker. Then I got lost in Fulton Street station for more than twenty minutes, walking in circles while trying to find the J/Z to Brooklyn. I soon learned that I was far from the only one.</p>
+      <p>In fall 2024 I started spending time in the station helping lost riders, photographing every decision point at eye level, and scanning the A/C and J/Z areas with iPhone LiDAR. My class prototype combined a 2D station map, the scan and a guide character in p5.js, with the hypothesis that the station's maps and signs were still not effective for this transfer. For the Projection Mapping course that semester, I projected two videos from the station, one first-person and one third-person, onto two sides of a pillar.</p>
+      <p>The seven decision points I mapped then became the backbone of the game in 2026.</p>
+      <div class="figs wide-narrow">
+        <figure>
+          <img src="../assets/img/lis/sign-stair-pt3.jpg" srcset="../assets/img/lis/sign-stair-pt3-sm.jpg 900w, ../assets/img/lis/sign-stair-pt3.jpg 1800w" sizes="(max-width: 900px) 100vw, 560px" width="1800" height="1012" loading="lazy" alt="A stair in Fulton Street station under a sign reading Exit, Broadway, Nassau, 9/11 Memorial, the 4 and 5 bullets, and at the far end Brooklyn and Queens with small J and Z bullets.">
+          <figcaption><span class="k">Point 3</span>A decision point on the way to the J/Z. Brooklyn &amp; Queens comes last on the sign, and its J and Z bullets are the smallest marks on it.</figcaption>
+        </figure>
+        <figure>
+          <img src="../assets/img/lis/origin-scan-2024.jpg" class="blend" width="540" height="538" loading="lazy" alt="An early, rough 3D scan of the A/C and J/Z areas of the station, floating on a white background.">
+          <figcaption><span class="k">2024</span>First Polycam scan of the A/C and J/Z areas.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 game -->
+  <section class="chapter" id="game">
+    <div class="chapter-side">
+      <span class="chapter-no">02</span>
+      <span class="label">May – Jun 2026 · Live web game</span>
+    </div>
+    <div class="body">
+      <h2>Fulton St. Wayfinding Challenge</h2>
+      <p>A mobile game built from my own photos, taken at a rider's eye height at the seven decision points. The mission: start on the A/C platform and find the J to Brooklyn, with a confused cat as your guide. One wrong destination, the J platform toward Broad St, is built in.</p>
+      <p>Its question, "Can you find the J train to Brooklyn?" runs through the whole project. I wore it on the back of a Halloween costume through the streets of New York, and it is on the board of the installation test in chapter 09.</p>
+      <p>Every play is logged (path, wrong turns, time), and a research dashboard shows the results. I call it <strong>an urban-design research project disguised as a web game</strong>.</p>
+      <p>By late December 2026 the game had 106 recorded plays, most of them from May 2026, the month it was exhibited. 26 reached the Brooklyn-bound J platform, 6 of them without a wrong turn. The players chose to play; they are not a sample of riders.</p>
+      <div class="linkrow"><a href="https://findinsubway.icare.love/" data-url="findinsubway.icare.love">Play it</a><a href="https://findinsubway.icare.love/dashboard" data-url="findinsubway.icare.love/dashboard">Live dashboard</a></div>
+      <div class="stats" aria-label="Dashboard figures, December 2026">
+        <div><b>106</b><span>Recorded plays</span></div>
+        <div><b>26</b><span>Reached the J toward Brooklyn</span></div>
+        <div><b>6</b><span>With no wrong turn</span></div>
+        <div><b>58%</b><span>Wrong turns at <span class="nb">the stair head</span> <span class="nb">(64 of 111 decisions)</span></span></div>
+      </div>
+      <div class="figs phones">
+        <figure><img src="../assets/img/lis/game-home-sm.jpg" width="415" height="900" loading="lazy" alt="Game home screen: Fulton St. Wayfinding Challenge, every wrong turn is data, with a cat and a button reading Find J to Brooklyn."></figure>
+        <figure><img src="../assets/img/lis/game-mission-sm.jpg" width="415" height="900" loading="lazy" alt="Mission screen: Brooklyn bound. The cat guide asks for the player's name."></figure>
+        <figure><img src="../assets/img/lis/game-leaderboard-sm.jpg" width="415" height="900" loading="lazy" alt="Leaderboard: lower scores win, with players' times and steps."></figure>
+      </div>
+      <figure style="margin-top:20px">
+        <img src="../assets/img/lis/game-outcomes.jpg" srcset="../assets/img/lis/game-outcomes-sm.jpg 900w, ../assets/img/lis/game-outcomes.jpg 1108w" sizes="(max-width: 900px) 100vw, 840px" width="1108" height="316" loading="lazy" alt="Dashboard section titled Of every 106 attempts, here's what happened: a bar split into 6 clean successes, 20 successes with at least one wrong turn, 17 plays given up and 63 timed out. Below it, the times and step counts of the successful plays.">
+        <figcaption><span class="k">Dashboard</span>How the 106 recorded plays ended, December 2026.</figcaption>
+      </figure>
+      <figure style="margin-top:20px">
+        <img src="../assets/img/lis/game-dashboard-sign.jpg" srcset="../assets/img/lis/game-dashboard-sign-sm.jpg 900w, ../assets/img/lis/game-dashboard-sign.jpg 1800w" sizes="(max-width: 900px) 100vw, 840px" width="1800" height="628" loading="lazy" alt="Dashboard section: One sign, three challenges. The J/Z direction is demoted; walk forward and walk upstairs look the same; it is unclear which arrows serve which lines.">
+        <figcaption><span class="k">Dashboard</span>From data back to design: three things that make the Point 3 sign hard to read.</figcaption>
+      </figure>
+      <div class="figs two">
+        <figure><img src="../assets/img/lis/halloween-costume-sm.jpg" width="675" height="900" loading="lazy" alt="A person at night on a New York street, wearing an orange box over the head with the brown J train symbol and eye holes cut into it, and a yellow poster that reads Trapped in Fulton St since 1905. Can you escape? A yellow taxi passes behind."><figcaption>Halloween: the J train as my costume.</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 kiosk -->
+  <section class="chapter" id="kiosk">
+    <div class="chapter-side">
+      <span class="chapter-no">03</span>
+      <span class="label">Dec 2025 – May 2026 · Exhibited twice</span>
+    </div>
+    <div class="body">
+      <h2>Lost Letter in Subway</h2>
+      <p>A story kiosk for a street window. Passers-by scan a QR code and share a story about getting lost underground. An AI model (Gemini) retells each one as a short magical-realism fragment, in the spirit of <em>One Hundred Years of Solitude</em>, and the screen cycles through them as an archive: <strong>"A Chronicle of Solitude."</strong></p>
+      <p>Exhibited at the Parsons Care Festival ("Visibilize-ing Care," March 2026) and again at Parsons x Impact: Seaport Satellite during NYCxDesign Week (May 2026), together with the game.</p>
+      <div class="linkrow"><a href="https://lostinsubway.icare.love/" data-url="lostinsubway.icare.love">Open the kiosk</a></div>
+      <div class="figs wide-narrow">
+        <figure>
+          <img src="../assets/img/lis/letter-window-street.jpg" srcset="../assets/img/lis/letter-window-street-sm.jpg 900w, ../assets/img/lis/letter-window-street.jpg 1800w" sizes="(max-width: 900px) 100vw, 560px" width="1800" height="1349" loading="lazy" alt="A New School street window at night, lit red, with the kiosk screen inside.">
+          <figcaption><span class="k">Mar 2026</span>The kiosk in a New School street window during the Parsons Care Festival.</figcaption>
+        </figure>
+        <figure>
+          <img src="../assets/img/lis/letter-kiosk-sm.jpg" width="675" height="900" loading="lazy" alt="Close-up of the kiosk screen in the window, showing a story in Chinese beside a QR code.">
+          <figcaption>A story submitted in Chinese.</figcaption>
+        </figure>
+      </div>
+      <figure style="margin-top:20px">
+        <img src="../assets/img/lis/letter-screen.jpg" srcset="../assets/img/lis/letter-screen-sm.jpg 900w, ../assets/img/lis/letter-screen.jpg 1800w" sizes="(max-width: 900px) 100vw, 840px" width="1800" height="1033" loading="lazy" alt="Kiosk screen: a retold story on parchment inside a subway-car window frame, with a QR code to submit your own.">
+        <figcaption><span class="k">Screen</span>A retold story inside a subway-window frame, with the QR code to add your own.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 04 writing -->
+  <section class="chapter" id="writing">
+    <div class="chapter-side">
+      <span class="chapter-no">04</span>
+      <span class="label">May 2026 · Design of Cities course</span>
+    </div>
+    <div class="body">
+      <h2>Designing Urban Legibility</h2>
+      <p>A research paper, <em>Designing Urban Legibility: A Study of Wayfinding at Fulton Street Station</em>, that brings the fieldwork, the game data and the stories together. Its central idea is the gap between <strong>planned legibility</strong> (what the signs intend) and <strong>lived legibility</strong> (what riders actually experience). It treats being lost as an overlooked urban signal: when the city becomes more legible, it becomes more accessible and more caring.</p>
+    </div>
+  </section>
+
+  <!-- before the model chapters: ask people to play first, so the model doesn't spoil the game -->
+  <div class="spoiler-note">
+    <p>Haven't played the game yet? <a href="https://findinsubway.icare.love/">Try it first</a>: the station model below gives away the way to the J/Z platform.</p>
+  </div>
+
+  <!-- 05 station model -->
+  <section class="chapter" id="model">
+    <div class="chapter-side">
+      <span class="chapter-no">05</span>
+      <span class="label">Nov – Dec 2026</span>
+      <span class="status">In progress</span>
+    </div>
+    <div class="body">
+      <h2>A phone-made model of the station's A/C–J/Z part</h2>
+      <p>I'm rebuilding this part of Fulton Street, the A/C platform, the mezzanine and the J/Z levels, from phone LiDAR scans and 4K video: camera solves in COLMAP, Gaussian splats, a fused scan mesh, and a clean, idealized model. The signs in this area, several hundred of them, are being registered in the model for a sign evaluation.</p>
+      <p>The "fabric" renders, inspired by <a href="https://www.lehmannmaupin.com/artists/do-ho-suh">Do Ho Suh</a>'s fabric architecture, draw each line's spaces as translucent cloth.</p>
+      <div class="figs three">
+        <figure><img src="../assets/img/lis/station-fabric-jz-lower-sm.jpg" width="675" height="900" loading="lazy" alt="Eye-level fabric render on the J/Z level with a green Brooklyn and Queens sign and a red stair."><figcaption>J/Z, lower level</figcaption></figure>
+        <figure><img src="../assets/img/lis/station-fabric-ac-platform-sm.jpg" width="675" height="900" loading="lazy" alt="Eye-level fabric render on the blue A/C platform, with the upper levels overhead."><figcaption>A/C platform</figcaption></figure>
+        <figure><img src="../assets/img/lis/station-fabric-jz-gates-sm.jpg" width="675" height="900" loading="lazy" alt="Fabric render of purple fare gates on the J/Z level."><figcaption>J/Z fare gates</figcaption></figure>
+      </div>
+      <figure style="margin-top:20px">
+        <img src="../assets/img/lis/station-fabric-east.jpg" class="blend" srcset="../assets/img/lis/station-fabric-east-sm.jpg 900w, ../assets/img/lis/station-fabric-east.jpg 1800w" sizes="(max-width: 900px) 100vw, 840px" width="1800" height="1125" loading="lazy" alt="Overview of the east end of the station model in colored translucent fabric, with a small human figure for scale.">
+        <figcaption><span class="k">Overview</span>The east end of the model, with a person for scale.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 06 window installation -->
+  <section class="chapter" id="window-installation">
+    <div class="chapter-side">
+      <span class="chapter-no">06</span>
+      <span class="label">Nov 2026</span>
+      <span class="status">Design stage</span>
+    </div>
+    <div class="body">
+      <h2>A fabric station, a conductor's window, and light</h2>
+      <p>A design for a physical piece. The A/C–J/Z part of the station hangs as a model sewn from translucent colored fabric, under one lamp that throws its shadow on the floor. Like the renders above, its coloring is inspired by <a href="https://www.lehmannmaupin.com/artists/do-ho-suh">Do Ho Suh</a>'s fabric architecture. Beside it hangs a real conductor's cab window from the NYC subway yard sale: a fixed place to stand and look, next to the free views of walking around.</p>
+      <p>LED pixels run through the fabric along routes a rider can take. Moving dots of light stand for riders who must find the J/Z platform toward Brooklyn and Queens, and their number follows an hour-by-hour estimate for 2025 built from open MTA data. Above the station a white strip marks Fulton Street. It is lit only in the 14 hours of that year when the City counted pedestrians there (NYC DOT): <strong>0.16% of the year</strong>. In the other 8,746 hours the strip stays dark, while the dots below keep moving.</p>
+      <p>The design demo runs in the browser: all of 2025 as a ten-minute loop, or one day at a time.</p>
+      <div class="linkrow"><a href="window-installation/" data-url="hey.icare.love/lost-in-subway/window-installation">Open the design demo</a></div>
+      <figure>
+        <img src="../assets/img/lis/window-installation-window.jpg" srcset="../assets/img/lis/window-installation-window-sm.jpg 900w, ../assets/img/lis/window-installation-window.jpg 1704w" sizes="(max-width: 900px) 100vw, 840px" width="1704" height="1120" loading="lazy" alt="Seen through an aluminum conductor's window: a long translucent model of the station in blue, pink, green and yellow, with small dots of light on it and a white line above.">
+        <figcaption><span class="k">Demo</span>Through the conductor's window. The white line above the station is Fulton Street, lit because the City is counting: 5 PM on a count day in May 2025.</figcaption>
+      </figure>
+      <div class="figs two">
+        <figure><img src="../assets/img/lis/window-installation-overview-sm.jpg" width="900" height="592" loading="lazy" alt="Overview of the design: the fabric station model hangs above its colored floor shadow, with the window and a gray figure for scale beside it."><figcaption>The model, its floor shadow, and the window. The model is 4 m long at 1:59.</figcaption></figure>
+        <figure><img src="../assets/img/lis/window-installation-close-sm.jpg" width="900" height="592" loading="lazy" alt="Close view of the fabric model where the green J/Z levels cross the blue A/C platform, with red stairs and light dots."><figcaption>Close-up at the J/Z crossing. The height is stretched 1.25 times so the levels can be read.</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 07 trails -->
+  <section class="chapter" id="trails">
+    <div class="chapter-side">
+      <span class="chapter-no">07</span>
+      <span class="label">Nov – Dec 2026</span>
+      <span class="status">In progress</span>
+    </div>
+    <div class="body">
+      <h2>Wandering trails</h2>
+      <p>Real commuters are cut out of my phone videos and placed where they stood in the scanned station. Their poses stack through time, an idea that grew from the 4D videos of <a href="https://www.instagram.com/reel/DdaH9kpg4iA/">Bradley Tangonan</a>, <a href="https://www.instagram.com/p_h_r_o_/">p_h_r_o_</a> and <a href="https://www.instagram.com/vinils/">vinils</a>, so each person leaves a translucent trail that thickens where they slow down or stop. In the trails, people appear only as anonymous gray figures.</p>
+      <figure>
+        <img src="../assets/img/lis/trails-platform.jpg" srcset="../assets/img/lis/trails-platform-sm.jpg 900w, ../assets/img/lis/trails-platform.jpg 1800w" sizes="(max-width: 900px) 100vw, 840px" width="1800" height="1012" loading="lazy" alt="In a clean model of the A/C platform, smoky gray trails left by walking commuters drift between the blue columns.">
+        <figcaption><span class="k">A/C platform</span>Trails in the clean station model.</figcaption>
+      </figure>
+      <div class="figs two">
+        <figure><img src="../assets/img/lis/trails-void-sm.jpg" class="blend" width="900" height="506" loading="lazy" alt="Gray ghost figures stacked into trails on a white background, with soft shadows."><figcaption>The same trails in empty space</figcaption></figure>
+        <figure><img src="../assets/img/lis/trails-drag-paths-sm.jpg" class="blend" width="900" height="506" loading="lazy" alt="Seen from above, several gray trails with dark shadows on a white floor."><figcaption>The trails from above</figcaption></figure>
+      </div>
+      <p>A short film uses cut-out riders in another way. It opens with the question from the game, "Can you find the J train to Brooklyn?" It is made from 17 minutes of phone video, filmed from one spot at the foot of a stair on the A/C platform on an evening in November 2026. Two riders who each pass the stair more than once are drawn in one color with cartoon faces; everyone else is a black silhouette. The dark frame, in which only chosen pieces of the picture stay lit, is an idea from <a href="https://www.instagram.com/vladsgn/">Vlad Dita</a>'s project "Fragments."</p>
+      <figure class="film">
+        <video controls preload="metadata" playsinline poster="../assets/img/lis/stair-film-poster.jpg" width="1920" height="1080">
+          <source src="../assets/video/lost-in-subway-stair-film.mp4" type="video/mp4">
+        </video>
+        <figcaption><span class="k">Film</span>1:27, December 2026. Music: Frédéric Chopin, Nocturne Op. 9 No. 2 (excerpt), <a href="https://commons.wikimedia.org/wiki/File:Frederic_Chopin_-_Nocturne_Eb_major_Opus_9,_number_2.ogg">performed by Martha Goldstein</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>. The film is shared under the same license.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 08 installation -->
+  <section class="chapter" id="installation">
+    <div class="chapter-side">
+      <span class="chapter-no">08</span>
+      <span class="label">Nov 2026</span>
+      <span class="status">Design stage</span>
+    </div>
+    <div class="body">
+      <h2>Hung point cloud</h2>
+      <p>A second design for a physical piece: thousands of beads on strings hung from a ceiling plate. From two marked spots the beads line up into a commuter's silhouette; a single overhead lamp casts their shadow on the floor as a second image, such as a route or the station plan. A browser simulator solves the bead positions for several viewpoints at once.</p>
+      <div class="figs wide-narrow">
+        <figure><img src="../assets/img/lis/installation-demo.jpg" srcset="../assets/img/lis/installation-demo-sm.jpg 900w, ../assets/img/lis/installation-demo.jpg 1800w" sizes="(max-width: 900px) 100vw, 560px" width="1800" height="997" loading="lazy" alt="Simulator view: hanging beads form a walking figure seen from position A, with a spiral shadow on the floor below."><figcaption><span class="k">Simulator</span>From position A the beads form a figure; the lamp draws a spiral on the floor.</figcaption></figure>
+        <figure><img src="../assets/img/lis/installation-projections-sm.jpg" class="blend" width="650" height="900" loading="lazy" alt="Grid of test projections: silhouettes from views A and B and floor-shadow shapes for several bead layouts."><figcaption>Test projections: views A and B, and the floor shadow.</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 09 lab test -->
+  <section class="chapter" id="lab-test">
+    <div class="chapter-side">
+      <span class="chapter-no">09</span>
+      <span class="label">Dec 2026</span>
+      <span class="status">Installation test</span>
+    </div>
+    <div class="body">
+      <h2>The Fulton St Wayfinding Lab</h2>
+      <p>An installation test on sixteen screens. In December 2026 I ran it in a computer lab: sixteen monitors each showed one spot of the station model, in the fabric colors, and a projector showed a board with the question from the game: can you find the J train to Brooklyn?</p>
+      <p>Ten small figures, drawn as stitched toys, each with a lamp on its head, walk through the station on a ten-minute loop. They stop where the way divides, sometimes read a sign, sometimes take a wrong turn and come back. The board lists what each one is doing and thinking. No screen shows the whole model, and where the screens stand in the room hints only loosely at how the places connect. The idea is to let a viewer feel a little lost, and to leave room to work that out.</p>
+      <p>The riders' routes are scripted for this test; they are not field data.</p>
+      <figure>
+        <img src="../assets/img/lis/lab-show-room.jpg" srcset="../assets/img/lis/lab-show-room-sm.jpg 900w, ../assets/img/lis/lab-show-room.jpg 1800w" sizes="(max-width: 900px) 100vw, 840px" width="1800" height="1350" loading="lazy" alt="A dark computer lab with sixteen lit monitors, each showing a different part of a colorful translucent station model. A projected board asks Can you find the J train to Brooklyn and lists ten riders.">
+        <figcaption><span class="k">Lab test</span>Sixteen monitors, each showing one spot of the model, and the board on the projector. December 2026.</figcaption>
+      </figure>
+      <div class="figs two">
+        <figure><img src="../assets/img/lis/lab-show-stairs-sm.jpg" width="720" height="900" loading="lazy" alt="Four monitors. On the upper two, small orange, pink, blue and green figures stand on red stairs. On the lower two, the blue A/C platform with a Fulton Street sign."><figcaption>Riders on the stairs, above two screens of the A/C platform</figcaption></figure>
+        <figure><img src="../assets/img/lis/lab-show-rider-sm.jpg" width="720" height="900" loading="lazy" alt="A monitor showing a purple figure with long ears and a small lamp on the A/C platform, beside a blue column. The screens behind show stairs and signs in pink and red."><figcaption>One of the ten riders, on the A/C platform</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10 fulton align -->
+  <section class="chapter" id="fulton-align">
+    <div class="chapter-side">
+      <span class="chapter-no">10</span>
+      <span class="label">Jan 2027 · Open-source tool</span>
+    </div>
+    <div class="body">
+      <h2>Fulton Align</h2>
+      <p>For the station model in chapter 05, one walk with my phone was not enough, so I made several, on different days. They did not fit together: the same column stood in two places, and the 3D scene built from the photos (a Gaussian splat) came out doubled and blurred.</p>
+      <p>So I built Fulton Align. It uses a subway station's own traits to calibrate phone scans before they become a 3D scene, and it reports how well that worked. The floor tiles are all one size, so the joints between them are its ruler. Signs, columns and walls hardly change, so they tie walks from different days together. The tool is most useful when all you have is a phone: no professional laser scanner, no 360 camera, no markers on the walls.</p>
+      <p>Fulton Align is a free, open-source command-line tool. This early version has been tested in this station only.</p>
+      <div class="linkrow"><a href="https://github.com/haolong/fulton-align" data-url="github.com/haolong/fulton-align">Fulton Align on GitHub</a></div>
+      <div class="figs three">
+        <figure><img src="../assets/img/lis/fulton-align-stair-before.jpg" width="768" height="768" loading="lazy" alt="A metal stair with a yellow edge on a subway platform, seen in a 3D scene. The steps, the handrail and the floor are smeared and doubled."><figcaption><span class="k">Before</span>One stair in the 3D scene built from my phone photos.</figcaption></figure>
+        <figure><img src="../assets/img/lis/fulton-align-stair-after.jpg" width="768" height="768" loading="lazy" alt="The same view after alignment. The steps, the handrail and the floor tiles are sharp."><figcaption><span class="k">After Fulton Align</span>Built from the same photos. This is one of the better examples.</figcaption></figure>
+        <figure><img src="../assets/img/lis/fulton-align-stair-photo.jpg" width="768" height="768" loading="lazy" alt="A photo of the same stair: metal steps with a yellow edge, a steel handrail, gray floor tiles and a blue column."><figcaption><span class="k">Real photo</span>The same stair, for comparison.</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <a class="next-proj" href="../newspaper-night-sky/"><span class="label">Next project</span><strong>Newspaper Night Sky →</strong></a>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="contact"><a href="../info/">Info</a><a href="https://www.instagram.com/one_sunny_morning/">Instagram</a><a href="https://github.com/haolong">GitHub</a><a href="../Haolong-Portfolio.pdf">Portfolio PDF</a></div>
+    <small>© 2026 Haolong</small>
+  </div>
+</footer>
+</body>
+</html>

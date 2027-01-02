@@ -1,0 +1,6 @@
+# local-only: build helpers, preview config, print sources and PDFs (except the published portfolio PDF).
+.claude/
+tools/
+print*.html
+*.pdf
+!Haolong-Portfolio.pdf
